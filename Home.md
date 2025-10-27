@@ -7,10 +7,10 @@
 
 ## Welcome
 
-Welcome to the wiki of Safe Exam Browser for Windows. We're currently in the process of compiling a list of frequently asked questions (FAQ) as well as other relevant information for the usage and/or troubleshooting of SEB for Windows.
-
 > [!TIP]
 > Please feel free to propose relevant information which may benefit other users by creating an issue or a discussion.
+
+Welcome to the wiki of Safe Exam Browser for Windows. We're currently in the process of compiling a list of frequently asked questions (FAQ) as well as other relevant information for the usage and/or troubleshooting of SEB for Windows.
 
 ## Information & Resources
 
