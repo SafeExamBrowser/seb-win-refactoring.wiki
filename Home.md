@@ -1,6 +1,6 @@
 ### Table Of Contents
 
-[Information & Resources](#information-resources)
+[Information & Resources](#information--resources)
 
 # Information & Resources
 
