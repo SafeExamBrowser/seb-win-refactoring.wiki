@@ -1,4 +1,10 @@
-At the moment, there is no further information available here. Please refer to our official website for:
+# Table Of Contents
+
+TBD
+
+# Information & Resources
+
+Please refer to our official website for further information and resources:
 
 * The latest news about the Safe Exam Browser project: https://safeexambrowser.org/news_en.html
 * The user manual of SEB for Windows: https://safeexambrowser.org/windows/win_usermanual_en.html
