@@ -1,8 +1,8 @@
-### Table Of Contents
+**Table Of Contents**
 
-[Information & Resources](#information--resources)
+- [FAQ](FAQ)
+- [Information & Resources](#information--resources)
 
-__TOC__
 
 # Information & Resources
 
