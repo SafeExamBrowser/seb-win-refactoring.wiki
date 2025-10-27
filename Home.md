@@ -4,7 +4,7 @@
 - [Information & Resources](#information--resources)
 
 
-# Information & Resources
+## Information & Resources
 
 Please refer to our official website for further information and resources:
 
