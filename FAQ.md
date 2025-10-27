@@ -1,7 +1,6 @@
 **Table Of Contents**
 
 - [Overview](#overview)
-- [SEB Service On BYOD](SEB-Service-On-BYOD)
 
 ## Overview
 
